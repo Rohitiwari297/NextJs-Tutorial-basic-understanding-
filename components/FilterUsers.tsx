@@ -13,9 +13,10 @@ import { useState } from "react"
 export default function FilterUsers({user}: {user: User[]}) {
     const [searchTerm, setSearchTurm ] = useState("")
 
-    const filterUsers = user.filter((user) => 
-        user.name.toLocaleLowerCase().includes(searchTerm.toLocaleLowerCase())
-    )
+    const filterUsers = user.filter((user) => {
+        console.log('Users',user)
+        return user.name.toLocaleLowerCase().includes(searchTerm.toLocaleLowerCase())
+    })
 
     return (
         <div>

@@ -31,6 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Link href="/rohit">Rohit</Link>
           <Link href="/rohit/classroom">Classroom</Link>
           <Link href="/apicall">API Call</Link>
+          {/* <Link href="/profile/rohit"> Profile</Link> */}
         </nav>
         <div className="flex-1 border rounded-2xl p-5">
           {children}
